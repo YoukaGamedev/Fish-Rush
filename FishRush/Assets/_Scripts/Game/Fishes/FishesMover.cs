@@ -29,4 +29,6 @@ public class FishesMover : MonoSingleton<FishesMover>
     {
         GameC.Instance.OnLevelStart -= MoveActivate;
     }
+
+
 }

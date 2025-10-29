@@ -113,8 +113,9 @@ public class EnemyFish : MonoBehaviour
         yVal = 0.2f;
     }
 
-    private void OnDestroy()
+        void OnDestroy()
     {
-        FishesMover.Instance.enemies.Remove(this);
+        if (FishesMover.Instance != null)
+            FishesMover.Instance.enemies.Remove(this);
     }
 }
